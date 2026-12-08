@@ -1,0 +1,8 @@
+[project]
+name = "soc3050-wifi-drone"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["pyserial==3.5"]
+
+[tool.uv]
+package = false
